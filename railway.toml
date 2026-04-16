@@ -1,0 +1,13 @@
+# Railway configuration. Nixpacks auto-detects Python from pyproject.toml.
+# Day 1 ships no web service — this config is scaffolded for when we add a
+# paper-trading worker / scheduler. It will not cause deploys to fail today.
+
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+# Placeholder start command. Overridden when a real service (paper broker,
+# data scheduler) is introduced in a later task.
+startCommand = "python -c \"print('Algo skeleton deployed. No service configured yet.')\""
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
