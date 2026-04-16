@@ -26,10 +26,10 @@ env/
 .env.*
 !.env.example
 
-# Local data / artifacts
-data/
-reports/
-validation.html
+# Local data / artifacts (root-level only — don't ignore src/algo/data)
+/data/
+/reports/
+/validation.html
 *.db
 *.db-journal
 
